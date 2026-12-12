@@ -1,24 +1,38 @@
-## [0.2.0] - 2026-12-11
+
+## [0.3.0] - 2026-12-12
 
 ### Added
 
-- Interactive user input.
-- Monthly income registration.
-- Registration of three expenses.
-- Total expenses calculation.
-- Remaining balance calculation.
-- Formatted financial report.
-- Brazilian locale configuration.
+- Financial balance classification.
+- Monthly salary validation.
+- Individual expense validation.
+- Guard clauses for invalid financial inputs.
+- Early program termination for invalid inputs.
+- Development standards documentation (STANDARDS.md).
 
 ### Improved
 
-- Variable naming conventions.
-- Primitive data type consistency.
+- English code documentation.
+- Variable naming consistency.
+- Code readability and organization.
 - Scanner resource management.
+- Financial report messages.
+- Project documentation.
 
 ### Validated
 
-- Positive balance.
-- Negative balance.
-- Zero balance.
-- Decimal values.
+- Positive balance classification.
+- Negative balance classification.
+- Zero balance classification.
+- Negative salary rejection.
+- Negative expense rejection.
+- Zero-value input acceptance.
+- Early program termination.
+
+### Known Limitations
+
+- Repeated validation logic.
+- Floating-point precision in financial calculations.
+- Non-numeric input handling is not implemented.
+- NaN and infinite values are not validated.
+- Invalid inputs terminate the program without retrying.
