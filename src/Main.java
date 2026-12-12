@@ -1,13 +1,48 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+import java.util.Scanner;
+import java.util.Locale;
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+public class Main {
+    public static void main(String[] args) {
+        
+        Locale.setDefault(Locale.of("pt", "BR"));
+        var scanner = new Scanner(System.in);
+
+        // Apresentacao do nome do sistema
+        System.out.println("===- FINNANCE -===");
+
+        // Solicitacao do nome do usuario
+        System.out.println("Enter your name:");
+        String userName = scanner.nextLine();
+
+        //Solicitacao do salario mensal do usuario
+        System.out.println("Enter your salary:");
+        double userSalary = scanner.nextDouble();
+
+        // Solicitacao de 3 despesas do Usuario
+        System.out.println("Enter your expense 01:");
+        double expense1 = scanner.nextDouble();
+
+        System.out.println("Enter your expense 02:");
+        double expense2 = scanner.nextDouble();
+
+        System.out.println("Enter your expense 03:");
+        double expense3 = scanner.nextDouble();
+
+        // Soma de todas despesas do usuario
+        double totalExpenses = expense1 + expense2 + expense3;
+
+        // Restante do salario do usuario
+        double remainingBalance = userSalary - totalExpenses;
+
+        // Relatorio ao usuario de gastos
+        System.out.println("===- FINANCIAL REPORT -===");
+        System.out.printf("Name: %s \nIncome: %.2f \nExpenses: %.2f \nBalance: %.2f \n", userName, userSalary, totalExpenses, remainingBalance);
+
+        scanner.close();
+
+
+
+
+
     }
 }

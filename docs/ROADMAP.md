@@ -1,0 +1,1 @@
+- [x] Challenge 001 - Financial Calculator
